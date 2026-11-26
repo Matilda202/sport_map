@@ -1,0 +1,14 @@
+﻿1 Endurance,,
+,,
+Research basis,"Aerobic and anaerobic energy systems always contribute together; the duration of a maximal effort decides which one dominates. Anaerobic supply dominates up to about 75–80 s, with equal contributions at about 79 s. In elite running the aerobic share rises from about 29% (200 m) to 84% (1500 m). Duration, not distance, determines the balance.",
+Key sources,"Gastin & Suppiah (2026), Sports Medicine, systematic review. Gastin (2001), Sports Medicine 31(10):725–741. Spencer & Gastin (2001), Med Sci Sports Exerc 33(1):157–162.",
+Scoring question,How long is the longest effort without a real recovery break (about 2 min or more of passive rest)?,
+Rules & edge cases,"Score effort length, not total event time when there are long breaks (ice hockey shifts score low). Repeated bursts belong to dimension 8.",
+,,
+Scoring scale,,
+Score,Anchor,Examples
+1,"Under 10 s; almost purely anaerobic","100 m, shot put, weightlifting"
+2,"10–75 s; mainly anaerobic","400 m, 100 m swim, ice hockey shift"
+3,"75 s – 4 min; mixed, around the aerobic–anaerobic crossover","800–1500 m, 2 km rowing, boxing round"
+4,"4–30 min; mainly aerobic","5–10 km run, 1500 m swim"
+5,"Over 30 min; almost entirely aerobic","Marathon, road cycling, football (45 min halves), Hyrox"

@@ -1,0 +1,7 @@
+# Private project notes
+*notes*.docx
+~$*.docx
+
+# OS / editor
+.DS_Store
+.vscode/
